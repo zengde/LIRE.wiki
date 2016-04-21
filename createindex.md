@@ -1,6 +1,6 @@
 # Creating an Index with Lire #
 
-Use one of the available [builders](http://www.semanticmetadata.net/wiki/builders) to create Lucene domunets and add them in your index. Following, you can find sample code on how to create an index using one or multiple features.
+Use one of the available [builders](https://github.com/zengde/LIRE/wiki/builders) to create Lucene domunets and add them in your index. Following, you can find sample code on how to create an index using one or multiple features.
 
 ## Sample Code - Indexing ##
 ```java
@@ -135,7 +135,7 @@ public class ParallelIndexing {
 ```
 
 ## Sample Code - Parallel Indexing using multiple and different features ##
-Parallel Indexer can be used to create index using global as well as local [features](http://www.semanticmetadata.net/wiki/features), at the same time.
+Parallel Indexer can be used to create index using global as well as local [features](https://github.com/zengde/LIRE/wiki/features), at the same time.
 
 ```java
 /**
