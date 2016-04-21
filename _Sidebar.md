@@ -1,15 +1,15 @@
 - [Home](https://github.com/zengde/LIRE/wiki)
 - Basics
- - Create Index
- - Search
+ - [Create Index](https://github.com/zengde/LIRE/wiki/createindex)
+ - [Search](https://github.com/zengde/LIRE/wiki/searchindex)
 - Advanced
- - SIMPLE Local Features
- - AutoColorCorrelogram
- - Applying Filters
- - Builders
- - Aggregators
- - Features
+ - [SIMPLE Local Features](https://github.com/zengde/LIRE/wiki//simple)
+ - [AutoColorCorrelogram](https://github.com/zengde/LIRE/wiki/autocolorcorrelation)
+ - [Applying Filters](https://github.com/zengde/LIRE/wiki/applyfilters)
+ - [Builders](https://github.com/zengde/LIRE/wiki/builders)
+ - [Aggregators](https://github.com/zengde/LIRE/wiki/aggregators)
+ - [Features](https://github.com/zengde/LIRE/wiki/features)
 - Other
- -  LIRE Internals
- -  Image Handling
-- Faq
+ -  [LIRE Internals](https://github.com/zengde/LIRE/wiki/lireinternals)
+ -  [Image Handling](https://github.com/zengde/LIRE/wiki/imageread)
+- [Faq](https://github.com/zengde/LIRE/wiki/lirefaq)
