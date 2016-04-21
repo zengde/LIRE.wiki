@@ -1,3 +1,15 @@
-##Lire - Lucene Image REtrieval
-##How does Lire actually work?
-##Performance
+- [Home](https://github.com/zengde/LIRE/wiki)
+- Basics
+ - Create Index
+ - Search
+- Advanced
+ - SIMPLE Local Features
+ - AutoColorCorrelogram
+ - Applying Filters
+ - Builders
+ - Aggregators
+ - Features
+- Other
+ -  LIRE Internals
+ -  Image Handling
+- Faq
